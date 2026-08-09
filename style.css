@@ -1,0 +1,297 @@
+:root {
+    --redColor:#c64d53;
+    --greenColor: rgb(126, 215, 126);
+    --accent: #A57149;
+}
+*{
+    background-color: #FFF2E0;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+header div {
+    display: flex;          
+    justify-content: space-between;  
+    align-items: center;     
+    padding: 10px 20px;      
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    margin: 0;      
+    color:#A57149;   
+}
+
+.addrasxod, .cancelChange {
+    padding: 15px;
+    max-width: 300px;
+    margin: 10px auto;
+}
+
+.addrasxod input,
+.addrasxod select,
+.addrasxod button,
+.cancelChange {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 8px;
+
+    
+}
+
+.addrasxod button:not(#cancelChange) {
+    background: var(--greenColor);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.addButton {
+    
+    padding: 8px 16px;       
+    font-size: 18px;         
+    cursor: pointer;         
+    border-radius: 8px;
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.change-btn{
+    font-size: 13px;         
+    cursor: pointer;         
+    border-radius: 8px;
+    color: var(--accent);
+    border-color: var(--accent);
+    padding: 8px 16px;
+}
+
+
+.delete-btn{
+    font-size: 13px;         
+    cursor: pointer;         
+    border-radius: 8px;
+    color: var(--accent);
+    border-color: var(--accent);
+    padding: 8px 16px;
+}
+.delete-btn:hover{
+    background-color: var(--redColor);
+    color:#FFF2E0;
+}
+
+#cancelChange:hover{
+    background-color: var(--redColor);
+    color:#FFF2E0;
+}
+
+.addButton:hover{
+    background-color:  var(--accent);
+    color:#FFF2E0;
+}
+
+.info {
+    background: white;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.info:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.summa {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2d3436;
+}
+
+.date {
+    font-size: 14px;
+    color: #636e72;
+    background: #f1f2f6;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin: 15px 0;
+}
+
+#filter,
+#dateFrom,
+#dateTo {
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+}
+
+.sumMonth {
+    width: fit-content;
+    margin: 20px auto;
+    padding: 12px 25px;
+    border-radius: 12px;
+    background-color: var(--accent);
+    color: white;
+    font-size: 18px;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 20px;
+}
+
+.nav ul, select {
+    display: flex;
+    list-style: none;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav a, select {
+    display: block;
+    padding: 8px 14px;
+    text-decoration: none;
+    color: #A57149;
+    border: 1px solid #A57149;
+    border-radius: 8px;
+    background-color: #FFF2E0;
+    transition: 0.2s;
+}
+
+.nav a:hover {
+    background-color: #A57149;
+    color: #FFF2E0;
+}
+
+.nav .active a:not(.lang) {
+    background-color: #A57149;
+    color: #FFF2E0;
+    font-weight: bold;
+}
+
+.chart {
+    width: 350px;
+    margin: 20px auto;
+}
+
+.budget {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #A57149;
+    border-radius: 10px;
+}
+
+.budget label {
+    color: #A57149;
+}
+
+.budget input {
+    margin-left: 8px;
+    padding: 8px;
+    border: 1px solid #A57149;
+    border-radius: 6px;
+    outline: none;
+}
+
+.budget input:focus {
+    border-color: #8c5d3b;
+}
+
+#saveBudget {
+    padding: 8px 14px;
+    border: 1px solid #A57149;
+    border-radius: 6px;
+    background-color: #A57149;
+    color: #FFF2E0;
+    cursor: pointer;
+}
+
+#saveBudget:hover {
+    background-color: #8c5d3b;
+}
+
+.cardBudget {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 12px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: #FFF2E0;
+    gap: 20px;
+}
+
+.budgett {
+    color: #A57149;
+    font-weight: bold;
+}
+
+.ostatok {
+    color: #4f8a4f;
+}
+
+.redBudget {
+    color: #c64d53;
+    font-weight: bold;
+}
+
+.changeBudget {
+    margin-left: auto;
+    padding: 6px 12px;
+    border: 1px solid #A57149;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #A57149;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.changeBudget:hover {
+    background-color: #A57149;
+    color: #FFF2E0;
+}
+
+.exportButton {
+    padding: 8px 14px;
+    border: 1px solid #A57149;
+    border-radius: 6px;
+    background-color: #FFF2E0;
+    color: #A57149;
+    cursor: pointer;
+}
+
+.exportButton:hover {
+    background-color: #A57149;
+    color: #FFF2E0;
+ } 
+
+.headerButtons {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    margin: 15px 0;
+}
