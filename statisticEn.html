@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <ul>
+            <li><a href="indexEn.html">Expense List</a></li>
+            <li class="active"><a href="statisticEn.html">Statistics</a></li>
+            <li class="lang"><a href="statistic.html">RU</a></li>
+        </ul>
+    </nav>
+    <h2>Statistics</h2>
+
+    <div class="chart">
+        <canvas id="pieChart"></canvas>
+
+
+        <canvas id="barChart"></canvas>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script type="module" src="statistics.js"></script>
+
+</html>
